@@ -8,7 +8,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">talor&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 53, Total Commits  (last year) : 6052, Total PRs: 725, Total Issues: 304, Contributed to (last year): 20</desc>
+        <desc id="descId">Total Stars Earned: 53, Total Commits  (last year) : 6090, Total PRs: 780, Total Issues: 350, Contributed to (last year): 20</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -72,7 +72,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 58.18629901033893;
+        stroke-dashoffset: 58.181553949127256;
       }
     }
   
@@ -198,7 +198,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >725</text>
+      >780</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -213,7 +213,7 @@
         x="224.01"
         y="12.5"
         data-testid="issues"
-      >304</text>
+      >350</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
